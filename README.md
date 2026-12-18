@@ -1,8 +1,8 @@
 # One Line: The Fridge at Midnight
 
 [![make.fun](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
-[![rank](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/kampungamanah/fridge-midnight-b25/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
-[![reward](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/kampungamanah/fridge-midnight-b25/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![rank](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/kampungamanah/fridge-midnight-b25b/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![reward](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/kampungamanah/fridge-midnight-b25b/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
 
 My entry for the make.fun one-line bounty about opening the fridge at
 midnight. The rules ask for a single sentence, no longer than 280
@@ -60,6 +60,10 @@ two coming from the em dash), one sentence, with four counted details —
 nine, half, one, three — plus the 12:18 clock time. That leaves 50
 characters of headroom under the 280-character gate, and the run exits
 cleanly with status 0.
+
+## Resubmission note
+
+This entry is resubmitted from a new repository (`fridge-midnight-b25b`) created after the competition opened; the entry text itself is unchanged.
 
 ## License
 
